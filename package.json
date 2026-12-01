@@ -1,0 +1,39 @@
+{
+  "name": "dracula-pro-inspired",
+  "displayName": "Dracula Pro Inspired",
+  "description": "A sleek, deeper dark VS Code theme inspired by the Dracula Pro aesthetic, built from the MIT Dracula palette with WCAG AA contrast.",
+  "version": "0.0.2",
+  "publisher": "local",
+  "icon": "assets/icon.png",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "dark",
+    "dracula",
+    "color-theme",
+    "pro"
+  ],
+  "galleryBanner": {
+    "color": "#1A1923",
+    "theme": "dark"
+  },
+  "scripts": {
+    "build": "node build.js",
+    "check": "node build.js --check"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "label": "Dracula Pro Inspired",
+        "uiTheme": "vs-dark",
+        "path": "./themes/dracula-pro-inspired-color-theme.json"
+      }
+    ]
+  }
+}
