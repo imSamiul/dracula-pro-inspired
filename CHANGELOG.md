@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.0.4
+- Removed italics from code tokens (comments, keywords, classes/types, parameters, decorators, HTML/JSX attributes) to match VS Code Dark Modern font styling (keeping italic only on Markdown `*italic*`).
+
 ## 0.0.3
 - Added 32 Dark Modern UI keys (Command Palette, Settings, Chat, Welcome page, tab/status bar focus states, notification header).
 - Purple-tinted selection, list hover/selection, and word/find highlights.

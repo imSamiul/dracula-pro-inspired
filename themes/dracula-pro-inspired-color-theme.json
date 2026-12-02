@@ -367,8 +367,7 @@
         "comment.block.documentation"
       ],
       "settings": {
-        "foreground": "#8C83BD",
-        "fontStyle": "italic"
+        "foreground": "#8C83BD"
       }
     },
     {
@@ -403,8 +402,7 @@
         "storage.modifier"
       ],
       "settings": {
-        "foreground": "#FF79C6",
-        "fontStyle": "italic"
+        "foreground": "#FF79C6"
       }
     },
     {
@@ -441,8 +439,7 @@
         "support.class.component"
       ],
       "settings": {
-        "foreground": "#8BE9FD",
-        "fontStyle": "italic"
+        "foreground": "#8BE9FD"
       }
     },
     {
@@ -466,8 +463,7 @@
         "variable.language"
       ],
       "settings": {
-        "foreground": "#FFB86C",
-        "fontStyle": "italic"
+        "foreground": "#FFB86C"
       }
     },
     {
@@ -478,8 +474,7 @@
         "storage.type.annotation"
       ],
       "settings": {
-        "foreground": "#BD93F9",
-        "fontStyle": "italic"
+        "foreground": "#BD93F9"
       }
     },
     {
@@ -523,8 +518,7 @@
         "entity.other.attribute-name"
       ],
       "settings": {
-        "foreground": "#50FA7B",
-        "fontStyle": "italic"
+        "foreground": "#50FA7B"
       }
     },
     {
@@ -586,8 +580,7 @@
         "markup.quote"
       ],
       "settings": {
-        "foreground": "#8C83BD",
-        "fontStyle": "italic"
+        "foreground": "#8C83BD"
       }
     },
     {
@@ -629,45 +622,21 @@
     }
   ],
   "semanticTokenColors": {
-    "keyword": {
-      "foreground": "#FF79C6",
-      "italic": true
-    },
+    "keyword": "#FF79C6",
     "string": "#F1FA8C",
     "function": "#50FA7B",
     "method": "#50FA7B",
-    "class": {
-      "foreground": "#8BE9FD",
-      "italic": true
-    },
-    "type": {
-      "foreground": "#8BE9FD",
-      "italic": true
-    },
-    "interface": {
-      "foreground": "#8BE9FD",
-      "italic": true
-    },
-    "enum": {
-      "foreground": "#8BE9FD",
-      "italic": true
-    },
+    "class": "#8BE9FD",
+    "type": "#8BE9FD",
+    "interface": "#8BE9FD",
+    "enum": "#8BE9FD",
     "enumMember": "#BD93F9",
     "number": "#BD93F9",
     "variable.readonly": "#BD93F9",
-    "parameter": {
-      "foreground": "#FFB86C",
-      "italic": true
-    },
-    "decorator": {
-      "foreground": "#BD93F9",
-      "italic": true
-    },
+    "parameter": "#FFB86C",
+    "decorator": "#BD93F9",
     "variable": "#F8F8F2",
     "property": "#F8F8F2",
-    "comment": {
-      "foreground": "#8C83BD",
-      "italic": true
-    }
+    "comment": "#8C83BD"
   }
 }

@@ -3,4 +3,3 @@
 build.js
 .gitignore
 *.vsix
-extras/**

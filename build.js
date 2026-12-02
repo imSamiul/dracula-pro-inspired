@@ -447,8 +447,7 @@ function buildTheme(p) {
           "comment.block.documentation"
         ],
         settings: {
-          foreground: p.comment,
-          fontStyle: "italic"
+          foreground: p.comment
         }
       },
       {
@@ -483,8 +482,7 @@ function buildTheme(p) {
           "storage.modifier"
         ],
         settings: {
-          foreground: p.pink,
-          fontStyle: "italic"
+          foreground: p.pink
         }
       },
       {
@@ -521,8 +519,7 @@ function buildTheme(p) {
           "support.class.component"
         ],
         settings: {
-          foreground: p.cyan,
-          fontStyle: "italic"
+          foreground: p.cyan
         }
       },
       {
@@ -546,8 +543,7 @@ function buildTheme(p) {
           "variable.language"
         ],
         settings: {
-          foreground: p.orange,
-          fontStyle: "italic"
+          foreground: p.orange
         }
       },
       {
@@ -558,8 +554,7 @@ function buildTheme(p) {
           "storage.type.annotation"
         ],
         settings: {
-          foreground: p.purple,
-          fontStyle: "italic"
+          foreground: p.purple
         }
       },
       {
@@ -603,8 +598,7 @@ function buildTheme(p) {
           "entity.other.attribute-name"
         ],
         settings: {
-          foreground: p.green,
-          fontStyle: "italic"
+          foreground: p.green
         }
       },
       {
@@ -666,8 +660,7 @@ function buildTheme(p) {
           "markup.quote"
         ],
         settings: {
-          foreground: p.comment,
-          fontStyle: "italic"
+          foreground: p.comment
         }
       },
       {
@@ -709,22 +702,22 @@ function buildTheme(p) {
       }
     ],
     semanticTokenColors: {
-      keyword: { foreground: p.pink, italic: true },
+      keyword: p.pink,
       string: p.yellow,
       function: p.green,
       method: p.green,
-      class: { foreground: p.cyan, italic: true },
-      type: { foreground: p.cyan, italic: true },
-      interface: { foreground: p.cyan, italic: true },
-      enum: { foreground: p.cyan, italic: true },
+      class: p.cyan,
+      type: p.cyan,
+      interface: p.cyan,
+      enum: p.cyan,
       enumMember: p.purple,
       number: p.purple,
       "variable.readonly": p.purple,
-      parameter: { foreground: p.orange, italic: true },
-      decorator: { foreground: p.purple, italic: true },
+      parameter: p.orange,
+      decorator: p.purple,
       variable: p.foreground,
       property: p.foreground,
-      comment: { foreground: p.comment, italic: true }
+      comment: p.comment
     }
   };
 }

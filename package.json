@@ -2,7 +2,7 @@
   "name": "dracula-pro-inspired",
   "displayName": "Dracula Pro Inspired",
   "description": "A sleek, deeper dark VS Code theme inspired by the Dracula Pro aesthetic, built from the MIT Dracula palette with WCAG AA contrast.",
-  "version": "0.0.3",
+  "version": "0.0.4",
   "publisher": "local",
   "icon": "assets/icon.png",
   "license": "MIT",
