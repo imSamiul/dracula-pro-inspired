@@ -40,3 +40,16 @@ code --install-extension dracula-pro-inspired-0.0.3.vsix
 ```
 
 Select **Dracula Pro Inspired** via `Ctrl+K Ctrl+T`.
+
+## Terminal, Oh My Posh & PowerShell Extras
+
+The `extras/` folder includes matching configs for:
+- **Windows Terminal** (`extras/windows-terminal/dracula-pro-inspired.json`): `#1A1923` background, `#2A2938` ANSI black, and matching tab theme.
+- **Oh My Posh** (`extras/oh-my-posh/`): `dracula-pro-inspired.omp.json` plus 41 rotating Dracula-recolored prompt themes.
+- **PowerShell & PSReadLine** (`extras/powershell/`): shared `theme.ps1` + PowerShell profiles.
+- **fzf & Obsidian** (`extras/fzf/fzf-opts.txt`, `extras/obsidian/dracula-pro-inspired.css`).
+
+To install the Windows Terminal, Oh My Posh, PowerShell, and fzf configs on Windows:
+```powershell
+.\extras\install.ps1
+```
