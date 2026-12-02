@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.0.3
+- Added 32 Dark Modern UI keys (Command Palette, Settings, Chat, Welcome page, tab/status bar focus states, notification header).
+- Purple-tinted selection, list hover/selection, and word/find highlights.
+- Colored bracket pair guides and subtler indent guides.
+- Lighter scrollbars; toolbar, banner, problem icon, chart, and extension button styling.
+- Softer current line (`#2A2938`) and borders (`#2E2C3D`). Accent colors unchanged.
+
 ## 0.0.2
 - Added `128x128` extension icon (`assets/icon.png`).
 
