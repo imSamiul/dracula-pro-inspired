@@ -36,7 +36,7 @@ A sleek, deeper dark VS Code theme inspired by the Dracula Pro aesthetic, built 
 
 ```bash
 npx @vscode/vsce package --allow-missing-repository
-code --install-extension dracula-pro-inspired-0.0.4.vsix
+code --install-extension dracula-pro-inspired-0.0.5.vsix
 ```
 
 Select **Dracula Pro Inspired** via `Ctrl+K Ctrl+T`.

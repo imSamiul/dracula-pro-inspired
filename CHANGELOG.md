@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.0.5
+- Updated extension icon (`assets/icon.png`) with a modern `256x256` Dracula emblem.
+
 ## 0.0.4
 - Removed italics from code tokens (comments, keywords, classes/types, parameters, decorators, HTML/JSX attributes) to match VS Code Dark Modern font styling (keeping italic only on Markdown `*italic*`).
 
